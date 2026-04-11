@@ -13,13 +13,16 @@ const Header = () => {
         alignItems: 'center'
       }}>
         <div style={{
-          fontSize: '2.5rem',
-          fontWeight: '900',
-          color: 'var(--primary)',
-          fontStyle: 'italic',
-          letterSpacing: '2px'
+          height: '60px',
+          display: 'flex',
+          alignItems: 'center'
         }}>
-          GenZ BD Shop
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img 
+            src="/logo.png" 
+            alt="GenZ BD Shop" 
+            style={{ height: '100%', width: 'auto' }} 
+          />
         </div>
       </div>
     </header>

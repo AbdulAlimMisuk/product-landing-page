@@ -4,10 +4,10 @@ const Trust = () => {
   const points = [
     { label: 'দ্রুত এবং কার্যকরী কাটিং', iconText: '⚡' },
     { label: 'সহজ ও নিরাপদ ব্যবহার', iconText: '🛡️' },
-    { label: 'হাজারো সন্তুষ্ট গ্রাহক', iconText: '👨‍🍳' },
+    { label: 'ক্যাশ অন ডেলিভারি সুবিধা', iconText: '📦' },
     { label: 'প্রিমিয়াম স্টেইনলেস স্টিল', iconText: '⚙️' },
     { label: 'সেরা দামের নিশ্চয়তা', iconText: '🏷️' },
-    { label: '৭ দিনের রিপ্লেসমেন্ট গ্যারান্টি', iconText: '🔄' }
+    { label: '১০০% অরিজিনাল পণ্য', iconText: '✅' }
   ];
 
   return (

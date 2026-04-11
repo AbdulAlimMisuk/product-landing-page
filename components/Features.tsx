@@ -2,7 +2,7 @@ import React from 'react';
 
 const Features = () => {
   const benefits = [
-    '৩টি ধারালো স্টেইনলেস স্টিল ব্লেড',
+    'ধারালো স্টেইনলেস স্টিল ব্লেড (৩ ও ৫ ব্লেড)',
     'বিদ্যুৎ খরচ ছাড়াই ব্যবহার উপযোগী',
     'সহজেই পরিষ্কার এবং স্টোর করা যায়',
     'পেঁয়াজ, আদা, রসুন এবং সবজি চপ করার জন্য সেরা',
@@ -14,7 +14,7 @@ const Features = () => {
     <section className="section-padding" style={{ backgroundColor: 'var(--secondary)' }}>
       <div className="container">
         <div className="section-title-box">
-          যে কারণে আমাদের 'Deen Push Choppe' সেরা
+          যে কারণে আমাদের 'Deen Push Chopper' সেরা
         </div>
 
         <div className="grid-2" style={{ marginTop: '40px' }}>
@@ -22,7 +22,7 @@ const Features = () => {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img 
               src="/chopper_clean.png" 
-              alt="Deen Push Choppe" 
+              alt="Deen Push Chopper" 
               style={{ width: '100%', borderRadius: '20px', boxShadow: 'var(--shadow-lg)' }}
             />
           </div>

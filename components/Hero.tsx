@@ -6,7 +6,7 @@ const Hero = () => {
       <div className="container" style={{ paddingBottom: '40px', paddingTop: '20px' }}>
         {/* Red Headline Box */}
         <div className="section-title-box">
-          আপনার রান্নাঘরের কাজকে সহজ ও দ্রুত করুন প্রিমিয়াম 'Deen Push Choppe' দিয়ে
+          আপনার রান্নাঘরের কাজকে সহজ ও দ্রুত করুন প্রিমিয়াম 'Deen Push Chopper' দিয়ে
         </div>
         
         <p style={{ 
@@ -31,7 +31,7 @@ const Hero = () => {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img 
             src="/hero.jpg" 
-            alt="Deen Push Choppe"
+            alt="Deen Push Chopper"
             style={{ width: '100%', height: 'auto', display: 'block' }}
           />
           
