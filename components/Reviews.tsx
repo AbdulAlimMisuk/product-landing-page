@@ -11,13 +11,13 @@ const reviewsData = [
 
 const Reviews = () => {
   return (
-    <section className="section-padding" style={{ backgroundColor: '#fff' }}>
+    <section className="section-padding" style={{ backgroundColor: "#fff" }}>
       <div className="container">
         <div className="section-title-box">
           অসংখ্য কাস্টমারের রিভিউ সমূহ
         </div>
         
-        <div className="grid-3" style={{ marginTop: '50px' }}>
+        <div className="grid-3" style={{ marginTop: "clamp(30px, 6vw, 50px)" }}>
           {reviewsData.map((review, index) => (
             <div key={index} className="review-card">
               <div className="review-header">
@@ -25,7 +25,7 @@ const Reviews = () => {
                   {review.name.charAt(0)}
                 </div>
                 <div>
-                  <h4 style={{ margin: 0, fontSize: '1.1rem' }}>{review.name}</h4>
+                  <h4 style={{ margin: 0, fontSize: "var(--fs-base)" }}>{review.name}</h4>
                   <div className="review-stars">
                     {Array(review.stars).fill(0).map((_, i) => (
                       <span key={i}>★</span>
@@ -33,18 +33,18 @@ const Reviews = () => {
                   </div>
                 </div>
               </div>
-              <p style={{ color: '#555', fontSize: '1rem', lineHeight: '1.5' }}>
+              <p style={{ color: "#555", fontSize: "var(--fs-sm)", lineHeight: "1.5" }}>
                 {review.text}
               </p>
-              <div style={{ marginTop: '15px', display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', color: '#888' }}>
+              <div style={{ marginTop: "12px", display: "flex", alignItems: "center", gap: "8px", fontSize: "0.85rem", color: "#888" }}>
                 <span>Verified Purchase</span>
-                <span style={{ color: '#4caf50' }}>●</span>
+                <span style={{ color: "#4caf50" }}>●</span>
               </div>
             </div>
           ))}
         </div>
 
-        <div style={{ textAlign: 'center', marginTop: '60px' }}>
+        <div style={{ textAlign: "center", marginTop: "clamp(40px, 8vw, 60px)" }}>
           <a href="#order" className="btn-primary">
             অর্ডার করতে চাই
           </a>

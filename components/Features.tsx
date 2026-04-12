@@ -1,4 +1,7 @@
+"use client";
+
 import React from 'react';
+import Image from 'next/image';
 
 const Features = () => {
   const benefits = [
@@ -11,44 +14,47 @@ const Features = () => {
   ];
 
   return (
-    <section className="section-padding" style={{ backgroundColor: 'var(--secondary)' }}>
+    <section className="section-padding" style={{ backgroundColor: "var(--secondary)" }}>
       <div className="container">
         <div className="section-title-box">
-          যে কারণে আমাদের 'Deen Push Chopper' সেরা
+          যে কারণে আমাদের &apos;Deen Push Chopper&apos; সেরা
         </div>
 
-        <div className="grid-2" style={{ marginTop: '40px' }}>
-          <div>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img 
+        <div className="grid-2" style={{ marginTop: "clamp(20px, 5vw, 40px)" }}>
+          <div style={{ order: 0 }}>
+            <Image 
               src="/chopper_clean.png" 
               alt="Deen Push Chopper" 
-              style={{ width: '100%', borderRadius: '20px', boxShadow: 'var(--shadow-lg)' }}
+              width={600}
+              height={400}
+              className="feature-image"
+              style={{ width: "100%", height: "auto", borderRadius: "20px", boxShadow: "var(--shadow-lg)" }}
             />
           </div>
           
-          <div style={{ paddingLeft: '20px' }}>
-            <ul style={{ listStyle: 'none' }}>
+          <div className="feature-content-box">
+            <ul style={{ listStyle: "none" }}>
               {benefits.map((benefit, index) => (
                 <li key={index} style={{ 
-                  display: 'flex', 
-                  alignItems: 'center', 
-                  gap: '15px', 
-                  marginBottom: '20px',
-                  fontSize: '1.2rem',
-                  fontWeight: '500',
-                  color: '#333'
+                  display: "flex", 
+                  alignItems: "center", 
+                  gap: "clamp(10px, 2.5vw, 15px)", 
+                  marginBottom: "clamp(12px, 2.5vw, 20px)",
+                  fontSize: "var(--fs-base)",
+                  fontWeight: "500",
+                  color: "#333"
                 }}>
                   <div style={{ 
-                    minWidth: '30px', 
-                    height: '30px', 
-                    backgroundColor: '#d12026', 
-                    borderRadius: '50%', 
-                    display: 'flex', 
-                    alignItems: 'center', 
-                    justifyContent: 'center',
-                    color: 'white',
-                    fontSize: '0.8rem'
+                    minWidth: "28px", 
+                    height: "28px", 
+                    backgroundColor: "#d12026", 
+                    borderRadius: "50%", 
+                    display: "flex", 
+                    alignItems: "center", 
+                    justifyContent: "center",
+                    color: "white",
+                    fontSize: "0.75rem",
+                    flexShrink: 0
                   }}>
                     ✓
                   </div>
@@ -59,12 +65,20 @@ const Features = () => {
           </div>
         </div>
 
-        <div style={{ textAlign: 'center', marginTop: '40px' }}>
+        <div style={{ textAlign: "center", marginTop: "clamp(30px, 6vw, 50px)" }}>
           <a href="#order" className="btn-primary">
             অর্ডার করতে চাই
           </a>
         </div>
       </div>
+
+      <style jsx>{`
+        @media (min-width: 992px) {
+          .feature-content-box {
+            padding-left: 40px;
+          }
+        }
+      `}</style>
     </section>
   );
 };

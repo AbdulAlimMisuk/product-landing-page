@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const fs = require('fs');
 const html = fs.readFileSync('site_source.html', 'utf8');
 
